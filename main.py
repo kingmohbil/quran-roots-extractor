@@ -34,7 +34,7 @@ def worker(_id: str, words_split: List[str], progress_bar, result):
 
             result[_id] = result.get(_id, {}) | clean_response(response.text)
             progress_bar.update(1)
-        except Exception():
+        except Exception:
             failed_chunks.append(split)
             print("Failed to process chunks")
 
